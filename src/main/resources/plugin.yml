@@ -1,0 +1,11 @@
+name: RandomKits
+version: '1.0'
+main: kits.RandomKits
+api-version: '1.21.11'
+commands:
+  kits:
+    usage: /kits <random|regive|stop|newseason>
+    permission: randomkits.admin
+permissions:
+  randomkits.admin:
+    default: op
